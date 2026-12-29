@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -40,7 +41,7 @@ namespace Tip_Dönüşümleri
 
             int z = 100;
             byte t = (byte)z;
-            Console.WriteLine("t;" + t);
+            Console.WriteLine("t:" + t);
 
             float w = 10.3f;
             byte v = (byte)w;
@@ -79,7 +80,7 @@ namespace Tip_Dönüşümleri
             double double1;
 
             rakam1 = Int32.Parse(metin1);
-            double1 = Double.Parse(metin2);
+            double1 = Double.Parse(metin2, CultureInfo.InvariantCulture);
 
             Console.WriteLine("rakam1:" + rakam1);
             Console.WriteLine("double1:" + double1);
